@@ -1,0 +1,8 @@
+C:\Test\UrunTakipProgrami.pdb
+C:\Test\UrunTakipProgrami.dll.config
+C:\Test\D3DCompiler_47_cor3.dll
+C:\Test\PenImc_cor3.dll
+C:\Test\PresentationNative_cor3.dll
+C:\Test\vcruntime140_cor3.dll
+C:\Test\wpfgfx_cor3.dll
+C:\Test\UrunTakipProgrami.exe

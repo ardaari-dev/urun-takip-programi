@@ -1,0 +1,151 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\ariar\\Desktop\\Yazilim_Projesi\\Nesne_Tabanli_Programlama_Yazilim_Projesi\\Project\\Main_Application\\UrunTakipProgrami\\UrunTakipProgrami\\UrunTakipProgrami.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\ariar\\Desktop\\Yazilim_Projesi\\Nesne_Tabanli_Programlama_Yazilim_Projesi\\Project\\Main_Application\\UrunTakipProgrami\\UrunTakipProgrami\\UrunTakipProgrami.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ariar\\Desktop\\Yazilim_Projesi\\Nesne_Tabanli_Programlama_Yazilim_Projesi\\Project\\Main_Application\\UrunTakipProgrami\\UrunTakipProgrami\\UrunTakipProgrami.csproj",
+        "projectName": "UrunTakipProgrami",
+        "projectPath": "C:\\Users\\ariar\\Desktop\\Yazilim_Projesi\\Nesne_Tabanli_Programlama_Yazilim_Projesi\\Project\\Main_Application\\UrunTakipProgrami\\UrunTakipProgrami\\UrunTakipProgrami.csproj",
+        "packagesPath": "C:\\Users\\ariar\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ariar\\Desktop\\Yazilim_Projesi\\Nesne_Tabanli_Programlama_Yazilim_Projesi\\Project\\Main_Application\\UrunTakipProgrami\\UrunTakipProgrami\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ariar\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0-windows"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0-windows7.0": {
+            "targetAlias": "net8.0-windows",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0-windows7.0": {
+          "targetAlias": "net8.0-windows",
+          "dependencies": {
+            "CuoreUI.Winforms": {
+              "target": "Package",
+              "version": "[2025.10.18.1, )"
+            },
+            "FSharp.Compiler.Service": {
+              "target": "Package",
+              "version": "[43.9.303, )"
+            },
+            "FireSharp": {
+              "target": "Package",
+              "version": "[2.0.4, )"
+            },
+            "Guna.Charts.WinForms": {
+              "target": "Package",
+              "version": "[1.1.0, )"
+            },
+            "Guna.UI2.WinForms": {
+              "target": "Package",
+              "version": "[2.0.4.7, )"
+            },
+            "MaterialSkin": {
+              "target": "Package",
+              "version": "[0.2.1, )"
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.22, )",
+              "autoReferenced": true
+            },
+            "System.Text.Encoding.CodePages": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "iTextSharp": {
+              "target": "Package",
+              "version": "[5.5.13.4, )"
+            },
+            "itext": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "itext.bouncy-castle-adapter": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "itext.commons": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "itext7": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            },
+            "itext7.bouncy-castle-adapter": {
+              "target": "Package",
+              "version": "[9.3.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Runtime.win-x64",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Runtime.win-x64",
+              "version": "[8.0.22, 8.0.22]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Runtime.win-x64",
+              "version": "[8.0.22, 8.0.22]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            },
+            "Microsoft.WindowsDesktop.App.WindowsForms": {
+              "privateAssets": "none"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x64": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

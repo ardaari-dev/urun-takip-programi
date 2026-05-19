@@ -1,0 +1,3 @@
+C:\PixelEnvanter\Publish\UrunTakipProgrami.pdb
+C:\PixelEnvanter\Publish\UrunTakipProgrami.dll.config
+C:\PixelEnvanter\Publish\UrunTakipProgrami.exe

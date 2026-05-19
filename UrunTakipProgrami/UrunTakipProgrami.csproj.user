@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>C:\Users\ariar\Desktop\Yazilim_Projesi\Nesne_Tabanli_Programlama_Yazilim_Projesi\Proje\UrunTakipProgrami\UrunTakipProgrami\Properties\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="CalculatorScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FastSaleScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LicenseActivateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MainScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="NoNetwork.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\FastSale_Screen\ReceiptSettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Safe_Screen\SafeAdd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Safe_Screen\SafeEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Safe_Screen\SafeInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Safe_Screen\SafeOutput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Safe_Screen\SafeTransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Stock_Screen\Brand.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Stock_Screen\Category.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Stock_Screen\StockEdit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Stock_Screen\StockInput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Stock_Screen\StockOutput.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Side_Pages\Stock_Screen\Unit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="StockScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SettingsScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SignupScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SafeScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="WorkspaceLoginScreen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="FastSaleScreen.resx">
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>
